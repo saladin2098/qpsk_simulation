@@ -1,0 +1,13 @@
+# Arduino build output
+build/
+*.hex
+*.elf
+*.bin
+*.eep
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
